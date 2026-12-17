@@ -3,93 +3,93 @@
   "metals": [
     {
       "name": "今日金价",
-      "sell_price": "792.85",
-      "today_price": "789.85",
-      "high_price": "799.62",
-      "low_price": "782.78",
+      "sell_price": "793.71",
+      "today_price": "790.71",
+      "high_price": "796.55",
+      "low_price": "791.21",
       "unit": "元/克",
-      "updated": "2026-12-17 05:28:33",
-      "updated_at": 1797456513408
+      "updated": "2026-12-17 09:56:01",
+      "updated_at": 1797472561960
     },
     {
       "name": "黄金价格",
-      "sell_price": "792.85",
-      "today_price": "789.85",
-      "high_price": "799.62",
-      "low_price": "782.78",
+      "sell_price": "793.71",
+      "today_price": "790.71",
+      "high_price": "796.55",
+      "low_price": "791.21",
       "unit": "元/克",
-      "updated": "2026-12-17 05:28:33",
-      "updated_at": 1797456513408
+      "updated": "2026-12-17 09:56:01",
+      "updated_at": 1797472561960
     },
     {
       "name": "黄金_9999",
-      "sell_price": "787.88",
-      "today_price": "782",
-      "high_price": "792",
+      "sell_price": "792.6",
+      "today_price": "792.51",
+      "high_price": "794",
       "low_price": "782",
       "unit": "元/克",
-      "updated": "2026-12-17 05:28:33",
-      "updated_at": 1797456513408
+      "updated": "2026-12-17 09:56:01",
+      "updated_at": 1797472561960
     },
     {
       "name": "黄金_T+D",
-      "sell_price": "785.5",
-      "today_price": "781",
-      "high_price": "791.35",
+      "sell_price": "792.71",
+      "today_price": "792.69",
+      "high_price": "793.84",
       "low_price": "781.8",
       "unit": "元/克",
-      "updated": "2026-12-17 05:28:33",
-      "updated_at": 1797456513408
+      "updated": "2026-12-17 09:56:01",
+      "updated_at": 1797472561960
     },
     {
       "name": "伦敦金(现货黄金)",
-      "sell_price": "3659.09",
-      "today_price": "3658.74",
-      "high_price": "3706.06",
-      "low_price": "3613.44",
+      "sell_price": "3669.45",
+      "today_price": "3669.1",
+      "high_price": "3677.25",
+      "low_price": "3652.91",
       "unit": "美元/盎司",
-      "updated": "2026-12-17 05:28:33",
-      "updated_at": 1797456513408
+      "updated": "2026-12-17 09:56:01",
+      "updated_at": 1797472561960
     },
     {
       "name": "纽约黄金(美国)",
-      "sell_price": "3678.6",
-      "today_price": "3678.2",
-      "high_price": "3727.2",
-      "low_price": "3632.7",
+      "sell_price": "3688.2",
+      "today_price": "3687.7",
+      "high_price": "3695.8",
+      "low_price": "3671",
       "unit": "美元/盎司",
-      "updated": "2026-12-17 05:28:33",
-      "updated_at": 1797456513408
+      "updated": "2026-12-17 09:56:01",
+      "updated_at": 1797472561960
     },
     {
       "name": "白银价格",
-      "sell_price": "9.451",
-      "today_price": "9.351",
-      "high_price": "9.518",
-      "low_price": "9.24",
+      "sell_price": "9.475",
+      "today_price": "9.375",
+      "high_price": "9.532",
+      "low_price": "9.417",
       "unit": "元/克",
-      "updated": "2026-12-17 05:28:33",
-      "updated_at": 1797456513408
+      "updated": "2026-12-17 09:56:01",
+      "updated_at": 1797472561960
     },
     {
       "name": "铂金价格",
-      "sell_price": "278.9",
-      "today_price": "277.4",
-      "high_price": "281.5",
-      "low_price": "272.8",
+      "sell_price": "278.2",
+      "today_price": "276.7",
+      "high_price": "281.3",
+      "low_price": "276.9",
       "unit": "元/克",
-      "updated": "2026-12-17 05:28:33",
-      "updated_at": 1797456513408
+      "updated": "2026-12-17 09:56:01",
+      "updated_at": 1797472561960
     },
     {
       "name": "钯金价格",
-      "sell_price": "189.4",
-      "today_price": "187.9",
-      "high_price": "191.2",
-      "low_price": "185.1",
+      "sell_price": "190",
+      "today_price": "188.5",
+      "high_price": "191.6",
+      "low_price": "189.2",
       "unit": "元/克",
-      "updated": "2026-12-17 05:28:33",
-      "updated_at": 1797456513408
+      "updated": "2026-12-17 09:56:01",
+      "updated_at": 1797472561960
     }
   ],
   "stores": [
