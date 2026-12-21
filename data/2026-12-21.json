@@ -3,106 +3,106 @@
   "metals": [
     {
       "name": "今日金价",
-      "sell_price": "796.56",
-      "today_price": "793.56",
-      "high_price": "797.59",
-      "low_price": "790.78",
+      "sell_price": "789.42",
+      "today_price": "786.42",
+      "high_price": "797.83",
+      "low_price": "787.02",
       "unit": "元/克",
-      "updated": "2026-12-21 08:57:19",
-      "updated_at": 1797814639262
+      "updated": "2026-12-21 14:47:52",
+      "updated_at": 1797835672217
     },
     {
       "name": "黄金价格",
-      "sell_price": "796.56",
-      "today_price": "793.56",
-      "high_price": "797.59",
-      "low_price": "790.78",
+      "sell_price": "789.42",
+      "today_price": "786.42",
+      "high_price": "797.83",
+      "low_price": "787.02",
       "unit": "元/克",
-      "updated": "2026-12-21 08:57:19",
-      "updated_at": 1797814639262
+      "updated": "2026-12-21 14:47:52",
+      "updated_at": 1797835672217
     },
     {
       "name": "黄金_9999",
-      "sell_price": "793",
-      "today_price": "786",
+      "sell_price": "789.89",
+      "today_price": "789.88",
       "high_price": "799",
       "low_price": "783",
       "unit": "元/克",
-      "updated": "2026-12-21 08:57:19",
-      "updated_at": 1797814639262
+      "updated": "2026-12-21 14:47:52",
+      "updated_at": 1797835672217
     },
     {
       "name": "黄金_T+D",
-      "sell_price": "792",
-      "today_price": "790.2",
-      "high_price": "791.05",
+      "sell_price": "789.42",
+      "today_price": "789.26",
+      "high_price": "796.8",
       "low_price": "784.24",
       "unit": "元/克",
-      "updated": "2026-12-21 08:57:19",
-      "updated_at": 1797814639262
+      "updated": "2026-12-21 14:47:52",
+      "updated_at": 1797835672217
     },
     {
       "name": "伦敦金(现货黄金)",
-      "sell_price": "3683.52",
-      "today_price": "3683.17",
-      "high_price": "3688.02",
-      "low_price": "3655.49",
+      "sell_price": "3654.8",
+      "today_price": "3654.45",
+      "high_price": "3689.74",
+      "low_price": "3643.72",
       "unit": "美元/盎司",
-      "updated": "2026-12-21 08:57:19",
-      "updated_at": 1797814639262
+      "updated": "2026-12-21 14:47:52",
+      "updated_at": 1797835672217
     },
     {
       "name": "纽约黄金(美国)",
-      "sell_price": "3700.7",
-      "today_price": "3700.4",
-      "high_price": "3705.5",
-      "low_price": "3674.2",
+      "sell_price": "3671.8",
+      "today_price": "3671.5",
+      "high_price": "3708",
+      "low_price": "3661.6",
       "unit": "美元/盎司",
-      "updated": "2026-12-21 08:57:19",
-      "updated_at": 1797814639262
+      "updated": "2026-12-21 14:47:52",
+      "updated_at": 1797835672217
     },
     {
       "name": "白银价格",
-      "sell_price": "9.701",
-      "today_price": "9.601",
-      "high_price": "9.732",
-      "low_price": "9.581",
+      "sell_price": "9.505",
+      "today_price": "9.405",
+      "high_price": "9.754",
+      "low_price": "9.47",
       "unit": "元/克",
-      "updated": "2026-12-21 08:57:19",
-      "updated_at": 1797814639262
+      "updated": "2026-12-21 14:47:52",
+      "updated_at": 1797835672217
     },
     {
       "name": "铂金价格",
-      "sell_price": "287.9",
-      "today_price": "286.4",
+      "sell_price": "284.4",
+      "today_price": "282.9",
       "high_price": "288.7",
-      "low_price": "283.3",
+      "low_price": "283.2",
       "unit": "元/克",
-      "updated": "2026-12-21 08:57:19",
-      "updated_at": 1797814639262
+      "updated": "2026-12-21 14:47:52",
+      "updated_at": 1797835672217
     },
     {
       "name": "钯金价格",
-      "sell_price": "198.8",
-      "today_price": "197.3",
+      "sell_price": "194.8",
+      "today_price": "193.3",
       "high_price": "200",
-      "low_price": "195",
+      "low_price": "194.3",
       "unit": "元/克",
-      "updated": "2026-12-21 08:57:19",
-      "updated_at": 1797814639262
+      "updated": "2026-12-21 14:47:52",
+      "updated_at": 1797835672217
     }
   ],
   "stores": [
     {
       "brand": "水贝黄金",
       "product": "黄金",
-      "price": "941",
+      "price": "938",
       "unit": "元/克",
-      "formatted": "941元/克",
+      "formatted": "938元/克",
       "updated": "2026-12-21",
       "updated_at": 1797782400000,
       "extra_product": "铂金",
-      "extra_price": "341"
+      "extra_price": "342"
     },
     {
       "brand": "周大福",
@@ -118,9 +118,9 @@
     {
       "brand": "老凤祥",
       "product": "黄金",
-      "price": "1106",
+      "price": "1109",
       "unit": "元/克",
-      "formatted": "1106元/克",
+      "formatted": "1109元/克",
       "updated": "2026-12-21",
       "updated_at": 1797782400000,
       "extra_product": "铂金",
@@ -129,24 +129,24 @@
     {
       "brand": "老庙黄金",
       "product": "黄金",
-      "price": "1103",
-      "unit": "元/克",
-      "formatted": "1103元/克",
-      "updated": "2026-12-21",
-      "updated_at": 1797782400000,
-      "extra_product": "铂金",
-      "extra_price": "511"
-    },
-    {
-      "brand": "周生生",
-      "product": "黄金",
       "price": "1110",
       "unit": "元/克",
       "formatted": "1110元/克",
       "updated": "2026-12-21",
       "updated_at": 1797782400000,
       "extra_product": "铂金",
-      "extra_price": "511"
+      "extra_price": "516"
+    },
+    {
+      "brand": "周生生",
+      "product": "黄金",
+      "price": "1108",
+      "unit": "元/克",
+      "formatted": "1108元/克",
+      "updated": "2026-12-21",
+      "updated_at": 1797782400000,
+      "extra_product": "铂金",
+      "extra_price": "516"
     },
     {
       "brand": "六福珠宝",
@@ -157,7 +157,7 @@
       "updated": "2026-12-21",
       "updated_at": 1797782400000,
       "extra_product": "铂金",
-      "extra_price": "532"
+      "extra_price": "538"
     },
     {
       "brand": "潮宏基",
@@ -168,7 +168,7 @@
       "updated": "2026-12-21",
       "updated_at": 1797782400000,
       "extra_product": "铂金",
-      "extra_price": "511"
+      "extra_price": "516"
     },
     {
       "brand": "谢瑞麟",
@@ -201,7 +201,7 @@
       "updated": "2026-12-21",
       "updated_at": 1797782400000,
       "extra_product": "铂金",
-      "extra_price": "531"
+      "extra_price": "536"
     },
     {
       "brand": "周大生",
@@ -212,7 +212,7 @@
       "updated": "2026-12-21",
       "updated_at": 1797782400000,
       "extra_product": "铂金",
-      "extra_price": "511"
+      "extra_price": "516"
     },
     {
       "brand": "中国黄金",
@@ -234,14 +234,14 @@
       "updated": "2026-12-21",
       "updated_at": 1797782400000,
       "extra_product": "铂金",
-      "extra_price": "471"
+      "extra_price": "476"
     },
     {
       "brand": "投资类",
       "product": "金条",
-      "price": "808",
+      "price": "804",
       "unit": "元/克",
-      "formatted": "808元/克",
+      "formatted": "804元/克",
       "updated": "2026-12-21",
       "updated_at": 1797782400000,
       "extra_product": "银条",
@@ -252,132 +252,132 @@
     {
       "bank": "工商银行",
       "product": "如意金条",
-      "price": "805.41",
+      "price": "805.77",
       "unit": "元/克",
-      "formatted": "805.41元/克",
-      "time": "03:12:19",
-      "updated": "2026-12-21 03:12:19",
-      "updated_at": 1797793939000
+      "formatted": "805.77元/克",
+      "time": "11:12:28",
+      "updated": "2026-12-21 11:12:28",
+      "updated_at": 1797822748000
     },
     {
       "bank": "中国银行",
       "product": "投资金条",
-      "price": "807.30",
+      "price": "805.10",
       "unit": "元/克",
-      "formatted": "807.30元/克",
-      "time": "03:12:19",
-      "updated": "2026-12-21 03:12:19",
-      "updated_at": 1797793939000
+      "formatted": "805.10元/克",
+      "time": "11:12:28",
+      "updated": "2026-12-21 11:12:28",
+      "updated_at": 1797822748000
     },
     {
       "bank": "建设银行",
       "product": "投资金条",
-      "price": "806.40",
+      "price": "804.90",
       "unit": "元/克",
-      "formatted": "806.40元/克",
-      "time": "03:12:19",
-      "updated": "2026-12-21 03:12:19",
-      "updated_at": 1797793939000
+      "formatted": "804.90元/克",
+      "time": "11:12:28",
+      "updated": "2026-12-21 11:12:28",
+      "updated_at": 1797822748000
     },
     {
       "bank": "农业银行",
       "product": "投资金条",
-      "price": "815.90",
+      "price": "810.38",
       "unit": "元/克",
-      "formatted": "815.90元/克",
-      "time": "03:12:19",
-      "updated": "2026-12-21 03:12:19",
-      "updated_at": 1797793939000
+      "formatted": "810.38元/克",
+      "time": "11:12:28",
+      "updated": "2026-12-21 11:12:28",
+      "updated_at": 1797822748000
     },
     {
       "bank": "民生银行",
       "product": "投资金条",
-      "price": "807.50",
+      "price": "807.00",
       "unit": "元/克",
-      "formatted": "807.50元/克",
-      "time": "03:12:19",
-      "updated": "2026-12-21 03:12:19",
-      "updated_at": 1797793939000
+      "formatted": "807.00元/克",
+      "time": "11:12:28",
+      "updated": "2026-12-21 11:12:28",
+      "updated_at": 1797822748000
     },
     {
       "bank": "平安银行",
       "product": "投资金条",
-      "price": "814.10",
+      "price": "810.70",
       "unit": "元/克",
-      "formatted": "814.10元/克",
-      "time": "03:12:19",
-      "updated": "2026-12-21 03:12:19",
-      "updated_at": 1797793939000
+      "formatted": "810.70元/克",
+      "time": "11:12:28",
+      "updated": "2026-12-21 11:12:28",
+      "updated_at": 1797822748000
     },
     {
       "bank": "邮政银行",
       "product": "投资金条",
-      "price": "811.00",
+      "price": "807.00",
       "unit": "元/克",
-      "formatted": "811.00元/克",
-      "time": "03:12:19",
-      "updated": "2026-12-21 03:12:19",
-      "updated_at": 1797793939000
+      "formatted": "807.00元/克",
+      "time": "11:12:28",
+      "updated": "2026-12-21 11:12:28",
+      "updated_at": 1797822748000
     },
     {
       "bank": "招商银行",
       "product": "投资金条",
-      "price": "805.51",
+      "price": "803.51",
       "unit": "元/克",
-      "formatted": "805.51元/克",
-      "time": "03:12:19",
-      "updated": "2026-12-21 03:12:19",
-      "updated_at": 1797793939000
+      "formatted": "803.51元/克",
+      "time": "11:12:28",
+      "updated": "2026-12-21 11:12:28",
+      "updated_at": 1797822748000
     },
     {
       "bank": "交通银行",
       "product": "投资金条",
-      "price": "811.500",
+      "price": "808.00",
       "unit": "元/克",
-      "formatted": "811.500元/克",
-      "time": "03:12:19",
-      "updated": "2026-12-21 03:12:19",
-      "updated_at": 1797793939000
+      "formatted": "808.00元/克",
+      "time": "11:12:28",
+      "updated": "2026-12-21 11:12:28",
+      "updated_at": 1797822748000
     },
     {
       "bank": "中信银行",
       "product": "投资金条",
-      "price": "808.60",
+      "price": "804.10",
       "unit": "元/克",
-      "formatted": "808.60元/克",
-      "time": "03:12:19",
-      "updated": "2026-12-21 03:12:19",
-      "updated_at": 1797793939000
+      "formatted": "804.10元/克",
+      "time": "11:12:28",
+      "updated": "2026-12-21 11:12:28",
+      "updated_at": 1797822748000
     },
     {
       "bank": "兴业银行",
       "product": "投资金条",
-      "price": "810.52",
+      "price": "804.50",
       "unit": "元/克",
-      "formatted": "810.52元/克",
-      "time": "03:12:19",
-      "updated": "2026-12-21 03:12:19",
-      "updated_at": 1797793939000
+      "formatted": "804.50元/克",
+      "time": "11:12:28",
+      "updated": "2026-12-21 11:12:28",
+      "updated_at": 1797822748000
     },
     {
       "bank": "中国黄金",
       "product": "投资金条",
-      "price": "808",
+      "price": "804",
       "unit": "元/克",
-      "formatted": "808元/克",
-      "time": "03:12:19",
-      "updated": "2026-12-21 03:12:19",
-      "updated_at": 1797793939000
+      "formatted": "804元/克",
+      "time": "11:12:28",
+      "updated": "2026-12-21 11:12:28",
+      "updated_at": 1797822748000
     },
     {
       "bank": "菜百首饰",
       "product": "投资金条",
-      "price": "810",
+      "price": "805.1",
       "unit": "元/克",
-      "formatted": "810元/克",
-      "time": "03:12:19",
-      "updated": "2026-12-21 03:12:19",
-      "updated_at": 1797793939000
+      "formatted": "805.1元/克",
+      "time": "11:12:28",
+      "updated": "2026-12-21 11:12:28",
+      "updated_at": 1797822748000
     },
     {
       "bank": "周大福",
@@ -385,9 +385,9 @@
       "price": "980",
       "unit": "元/克",
       "formatted": "980元/克",
-      "time": "03:12:19",
-      "updated": "2026-12-21 03:12:19",
-      "updated_at": 1797793939000
+      "time": "11:12:28",
+      "updated": "2026-12-21 11:12:28",
+      "updated_at": 1797822748000
     },
     {
       "bank": "周大福",
@@ -395,9 +395,9 @@
       "price": "850",
       "unit": "元/克",
       "formatted": "850元/克",
-      "time": "03:12:19",
-      "updated": "2026-12-21 03:12:19",
-      "updated_at": 1797793939000
+      "time": "11:12:28",
+      "updated": "2026-12-21 11:12:28",
+      "updated_at": 1797822748000
     },
     {
       "bank": "六福珠宝",
@@ -405,9 +405,9 @@
       "price": "978",
       "unit": "元/克",
       "formatted": "978元/克",
-      "time": "03:12:19",
-      "updated": "2026-12-21 03:12:19",
-      "updated_at": 1797793939000
+      "time": "11:12:28",
+      "updated": "2026-12-21 11:12:28",
+      "updated_at": 1797822748000
     },
     {
       "bank": "金至尊珠宝",
@@ -415,92 +415,92 @@
       "price": "978",
       "unit": "元/克",
       "formatted": "978元/克",
-      "time": "03:12:19",
-      "updated": "2026-12-21 03:12:19",
-      "updated_at": 1797793939000
+      "time": "11:12:28",
+      "updated": "2026-12-21 11:12:28",
+      "updated_at": 1797822748000
     },
     {
       "bank": "老凤祥",
       "product": "投资金条",
-      "price": "972",
+      "price": "974",
       "unit": "元/克",
-      "formatted": "972元/克",
-      "time": "03:12:19",
-      "updated": "2026-12-21 03:12:19",
-      "updated_at": 1797793939000
+      "formatted": "974元/克",
+      "time": "11:12:28",
+      "updated": "2026-12-21 11:12:28",
+      "updated_at": 1797822748000
     },
     {
       "bank": "老庙黄金",
       "product": "投资金条",
-      "price": "928",
+      "price": "935",
       "unit": "元/克",
-      "formatted": "928元/克",
-      "time": "03:12:19",
-      "updated": "2026-12-21 03:12:19",
-      "updated_at": 1797793939000
+      "formatted": "935元/克",
+      "time": "11:12:28",
+      "updated": "2026-12-21 11:12:28",
+      "updated_at": 1797822748000
     },
     {
       "bank": "周生生",
       "product": "工艺金条",
-      "price": "980",
+      "price": "977",
       "unit": "元/克",
-      "formatted": "980元/克",
-      "time": "03:12:19",
-      "updated": "2026-12-21 03:12:19",
-      "updated_at": 1797793939000
+      "formatted": "977元/克",
+      "time": "11:12:28",
+      "updated": "2026-12-21 11:12:28",
+      "updated_at": 1797822748000
     }
   ],
   "recycle": [
     {
       "type": "黄金回收",
-      "price": "777",
+      "price": "775",
       "unit": "元/克",
-      "formatted": "777元/克",
+      "formatted": "775元/克",
       "purity": "99.9%-99.999%",
       "updated": "2026-12-21",
       "updated_at": 1797782400000
     },
     {
       "type": "22k金回收",
-      "price": "679",
+      "price": "677",
       "unit": "元/克",
-      "formatted": "679元/克",
+      "formatted": "677元/克",
       "purity": "91.6%",
       "updated": "2026-12-21",
       "updated_at": 1797782400000
     },
     {
       "type": "18k金回收",
-      "price": "560",
+      "price": "558",
       "unit": "元/克",
-      "formatted": "560元/克",
+      "formatted": "558元/克",
       "purity": "75.0%",
       "updated": "2026-12-21",
       "updated_at": 1797782400000
     },
     {
       "type": "14k金回收",
-      "price": "433",
+      "price": "432",
       "unit": "元/克",
-      "formatted": "433元/克",
+      "formatted": "432元/克",
       "purity": "58.5%",
       "updated": "2026-12-21",
       "updated_at": 1797782400000
     },
     {
       "type": "999铂金回收",
-      "price": "242",
+      "price": "243",
       "unit": "元/克",
-      "formatted": "242元/克",
+      "formatted": "243元/克",
       "purity": "99.9%",
       "updated": "2026-12-21",
       "updated_at": 1797782400000
     },
     {
       "type": "999钯金回收",
-      "price": "124",
+      "price": "125",
       "unit": "元/克",
-      "formatted": "124元/克",
+      "formatted": "125元/克",
       "purity": "99.9%",
       "updated": "2026-12-21",
       "updated_at": 1797782400000
