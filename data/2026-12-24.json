@@ -3,93 +3,93 @@
   "metals": [
     {
       "name": "今日金价",
-      "sell_price": "786.88",
-      "today_price": "783.88",
+      "sell_price": "785.49",
+      "today_price": "782.49",
       "high_price": "788.46",
       "low_price": "778.88",
       "unit": "元/克",
-      "updated": "2026-12-24 15:04:45",
-      "updated_at": 1798095885232
+      "updated": "2026-12-24 23:11:32",
+      "updated_at": 1798125092042
     },
     {
       "name": "黄金价格",
-      "sell_price": "786.88",
-      "today_price": "783.88",
+      "sell_price": "785.49",
+      "today_price": "782.49",
       "high_price": "788.46",
       "low_price": "778.88",
       "unit": "元/克",
-      "updated": "2026-12-24 15:04:45",
-      "updated_at": 1798095885232
+      "updated": "2026-12-24 23:11:32",
+      "updated_at": 1798125092042
     },
     {
       "name": "黄金_9999",
-      "sell_price": "787.2",
-      "today_price": "787.12",
-      "high_price": "788.4",
-      "low_price": "772.12",
+      "sell_price": "785",
+      "today_price": "783.11",
+      "high_price": "785.99",
+      "low_price": "781.5",
       "unit": "元/克",
-      "updated": "2026-12-24 15:04:45",
-      "updated_at": 1798095885232
+      "updated": "2026-12-24 23:11:32",
+      "updated_at": 1798125092042
     },
     {
       "name": "黄金_T+D",
-      "sell_price": "786.88",
-      "today_price": "786.77",
-      "high_price": "788.41",
-      "low_price": "771.8",
+      "sell_price": "784.99",
+      "today_price": "784.31",
+      "high_price": "785.3",
+      "low_price": "781.8",
       "unit": "元/克",
-      "updated": "2026-12-24 15:04:45",
-      "updated_at": 1798095885232
+      "updated": "2026-12-24 23:11:32",
+      "updated_at": 1798125092042
     },
     {
       "name": "伦敦金(现货黄金)",
-      "sell_price": "3654.62",
-      "today_price": "3654.42",
-      "high_price": "3661.66",
+      "sell_price": "3647.39",
+      "today_price": "3647.19",
+      "high_price": "3662.64",
       "low_price": "3606.47",
       "unit": "美元/盎司",
-      "updated": "2026-12-24 15:04:45",
-      "updated_at": 1798095885232
+      "updated": "2026-12-24 23:11:32",
+      "updated_at": 1798125092042
     },
     {
       "name": "纽约黄金(美国)",
-      "sell_price": "3669.7",
-      "today_price": "3669.5",
-      "high_price": "3676.6",
+      "sell_price": "3662.1",
+      "today_price": "3661.7",
+      "high_price": "3677.6",
       "low_price": "3621.4",
       "unit": "美元/盎司",
-      "updated": "2026-12-24 15:04:45",
-      "updated_at": 1798095885232
+      "updated": "2026-12-24 23:11:32",
+      "updated_at": 1798125092042
     },
     {
       "name": "白银价格",
-      "sell_price": "9.471",
-      "today_price": "9.371",
-      "high_price": "9.542",
+      "sell_price": "9.533",
+      "today_price": "9.433",
+      "high_price": "9.559",
       "low_price": "9.382",
       "unit": "元/克",
-      "updated": "2026-12-24 15:04:45",
-      "updated_at": 1798095885232
+      "updated": "2026-12-24 23:11:32",
+      "updated_at": 1798125092042
     },
     {
       "name": "铂金价格",
-      "sell_price": "294.2",
-      "today_price": "292.7",
+      "sell_price": "294.6",
+      "today_price": "293.1",
       "high_price": "295.6",
       "low_price": "287",
       "unit": "元/克",
-      "updated": "2026-12-24 15:04:45",
-      "updated_at": 1798095885232
+      "updated": "2026-12-24 23:11:32",
+      "updated_at": 1798125092042
     },
     {
       "name": "钯金价格",
-      "sell_price": "196.3",
-      "today_price": "194.8",
+      "sell_price": "195.2",
+      "today_price": "193.7",
       "high_price": "199.8",
-      "low_price": "193.6",
+      "low_price": "193",
       "unit": "元/克",
-      "updated": "2026-12-24 15:04:45",
-      "updated_at": 1798095885232
+      "updated": "2026-12-24 23:11:32",
+      "updated_at": 1798125092042
     }
   ],
   "stores": [
